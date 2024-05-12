@@ -78,7 +78,7 @@ This is a system function. ``output_style(change_value)``. If change_value is fr
 #### SAVE_DECIMAL_POINT
 This is a system function. ``save_decimal_point(change_value)``. change_value is the decimal points that will be saved with the answer(which will still be calculated by fraction) , and it will be the decimal point that will be saved with the ^ operator. For example, when you're in the decimal mode (more on that in output_style) ,if the change_value is 1, the answer of 12/5 is 2.4, if the change_value is 5, the answer of 12/5 is 2.40000 . If the change_value is 0, the answer of 15^(1/2) is 3. If the change_value is five, the answer of 15^(1/2) is 193649/50000 (assuming you're in fraction mode). Function returns 0.
 #### SYSTEM
-This is a system function that allows you to use terminal in the function calculator. Use it like the **print functions**. Function returns 0.
+This is a system function that allows you to use terminal in the function calculator. Use it like the [print functions](https://github.com/HDMGYDKN/simple_function_calculator/wiki#printh). Function returns 0.
 #### DO_OUTPUT
 This is a system function that allows you to set if the print function print on the terminal.(0 for false, 1 for true) Function returns 0.  
 ### PRINT.H
